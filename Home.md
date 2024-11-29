@@ -9,7 +9,7 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
 ### **Main Tab**
 
 #### **Rules**
-- #### **Comp size**  
+- ##### **Comp size**  
   Simply how many champions you want in your comp. Not a level, meaning a size of 6 can include level 5 units.
 
 - **Depth lvl.**  
