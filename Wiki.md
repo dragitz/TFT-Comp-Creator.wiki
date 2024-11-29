@@ -71,7 +71,7 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
    
    This ensures that you will get a minimum amount of tanks as well as ranged units.
 
-- ##### **[Max champs with 3 traits](max-champs-with-3-traits)**  
+- ##### **[Max champs with 3 traits](#max-champs-with-3-traits)**  
    I developed this setting for the set 10, because since the program outputs the "best" comp in terms of synergy, units with more than 2 traits tend to have better scorings, while it is true that you might get a good comp, units with 2 or more traits will inherently create a bias towards those traits.
 
    tl;dr more traits = higher probability of being chosen
