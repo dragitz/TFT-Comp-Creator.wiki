@@ -49,7 +49,30 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
    
    ![image](https://github.com/user-attachments/assets/7de73433-b07f-4d1f-b192-cdec131773ba)
 
-- ##### **Min/Max active traits**  
+- ##### **Max inactive traits**  
    This calculates the total inactive traits, which is the opposite of an active one.
 
    The above screenshot contains 3 inactive traits
+
+- ##### **Max comp cost**  
+   The original goal of this feature was to compute (using statistical probability) the overall cost, but never really finished coding this feature.
+
+   Though it does work, it's not necessary. Once I finish the rest of the functions, I'll work on the cost estimate another day
+
+- ##### **Min/Max Ranged/Tank**  
+   For a unit to be considered as ``Ranged`` it must have an attack range of at least >= 4
+
+   For a unit to be considered as ``Tank`` it must have an attack range of max <= 1
+   
+   This ensures that you will get a minimum amount of tanks as well as ranged units.
+
+- ##### **Max champs with 3 traits**  
+   I developed this setting for the set 10, because since the program outputs the "best" comp in terms of synergy, units with more than 2 traits tend to have better scorings, while it is true that you might get a good comp, units with 2 or more traits will inherently create a bias towards those traits.
+
+   tl;dr more traits = higher probability of being chosen
+
+- ##### **Disallow unbalanced traits**  
+   This option will not allow a trait to have a different amount of champions compared to its breakpoints.
+
+   TL;DR: If Trait == Anima Squad (3/5/7) but Trait has a value of 6 (so it's active)
+  the comp is considered unbalanced, therefore filtered out.
