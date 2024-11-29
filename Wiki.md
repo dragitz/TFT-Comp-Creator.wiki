@@ -64,7 +64,7 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
 
    Though it does work, it's not necessary. Once I finish the rest of the functions, I'll work on the cost estimate another day
 
-- ##### **[Min/Max Ranged/Tank](#min-max-ranged-tank)**  
+- ##### **[Min/Max Ranged/Tank](#minmax-rangedtank)**  
    For a unit to be considered as ``Ranged`` it must have an attack range of at least >= 4
 
    For a unit to be considered as ``Tank`` it must have an attack range of max <= 1
