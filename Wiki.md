@@ -1,4 +1,4 @@
-*the current page isn't finished and it' a WIP*
+*the current page isn't finished and it's a WIP*
 
 ## What is TFT Comp Creator?
 
