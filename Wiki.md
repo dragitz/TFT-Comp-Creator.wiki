@@ -47,7 +47,7 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
 - ##### **[Min Upgrades on included traits](#min-upgrades-on-included-traits)**  
   This one is pretty similar to the "min upgrades" but it focuses on traits that have been specified in the "Include / Exclude" tab
   
-- ##### **[Min/Max active traits](#min-max-active-traits)**  
+- ##### **[Min/Max active traits](#minmax-active-traits)**  
    For a trait to be considered active it must meet or exceed its minimum breakpoint and is not a unique trait with no further progression possible
    
    For example, the following comp is considered to have 0 active traits
