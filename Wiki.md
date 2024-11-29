@@ -40,7 +40,7 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
 	   The sum of all upgrade levels across all active traits is returned as the total upgrades for the composition.
 	**Visual Example**
 	
-	All comps in the screenshot have an upgrade level of 2
+	_All comps in the screenshot have an upgrade level of 2_
 
 	![image](https://github.com/user-attachments/assets/408413dc-f847-4f15-8cef-7a8b7c230b06)
 
