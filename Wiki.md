@@ -44,22 +44,22 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
 
 	![image](https://github.com/user-attachments/assets/408413dc-f847-4f15-8cef-7a8b7c230b06)
 
-- ##### **[Min Upgrades on included traits]?(#min-upgrades-on-included-traits)**  
+- ##### **[Min Upgrades on included traits](#min-upgrades-on-included-traits)**  
   This one is pretty similar to the "min upgrades" but it focuses on traits that have been specified in the "Include / Exclude" tab
   
-- ##### **[Min/Max active traits](min-max-active-traits)**  
+- ##### **[Min/Max active traits](#min-max-active-traits)**  
    For a trait to be considered active it must meet or exceed its minimum breakpoint and is not a unique trait with no further progression possible
    
    For example, the following comp is considered to have 0 active traits
    
    ![image](https://github.com/user-attachments/assets/7de73433-b07f-4d1f-b192-cdec131773ba)
 
-- ##### **[Max inactive traits](max-inactive-traits)**  
+- ##### **[Max inactive traits](#max-inactive-traits)**  
    This calculates the total inactive traits, which is the opposite of an active one.
 
    The above screenshot contains 3 inactive traits
 
-- ##### **[Max comp cost](max-comp-cost)**  
+- ##### **[Max comp cost](#max-comp-cost)**  
    The original goal of this feature was to compute (using statistical probability) the overall cost, but never really finished coding this feature.
 
    Though it does work, it's not necessary. Once I finish the rest of the functions, I'll work on the cost estimate another day
@@ -85,19 +85,19 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
 - ##### **[Allow excluded traits to have the minimum BP](#Allow-excluded-traits-to-have-the-minimum-BP)**  
    If you specified a bunch of traits to be excluded, but do not see any result, or you are willing to give the program some margin of freedom, you can enable this option and instead of seeing those excluded traits as prohibited, it will allow those traits to be active only if they reach their first BP (bronze trait)
 
-- ##### **Traits must all be bronze**  
+- ##### **[Traits must all be bronze](#Traits-must-all-be-bronze)**  
    In TFT there's an augment called ``Bronze For Life`` with different tiers. If you want to generate a comp for that augment, I highly recommend checking this box and also increase the minimum amount of traits.
 
    Note: Usually, without specifying any additional emblems, you can have at most a number of active traits +1 higher than your total units
 
-- ##### **Carry logic**  
+- ##### **[Carry logic](#carry-logic)**  
    This is an experimental feature but quite intriguing. When you add a champion into the inclusion tab, and tick this option, you tell the program that the champion(s) are carries. 
 
    A carry is defined by having all of its traits active. 
 
    So if you include a champion with 3 traits, the program will only generate comps that have all of the champion traits active
 
-- ##### **Optimizer**  
+- ##### **[Optimizer](#optimizer)**  
    This feature is one of the most used to truly get the most out of this program.
 
    For each trait that you haven't excluded, it will try to create a comp for that trait.
