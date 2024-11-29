@@ -23,7 +23,7 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
    - A `Depth Level` of 3 will prioritize the top 3 most frequent traits in the composition.
    - Note: Greater values will increase the quality of findings, but also time to compute
 
-- ##### **[#Min Upgrades](#min-upgrades)**
+- ##### **[Min Upgrades](#min-upgrades)**
 
 	The **Min Upgrades** feature calculates the total upgrade levels across all active traits in the composition. This helps users understand how well their traits have progressed toward stronger synergies.
 
@@ -44,45 +44,45 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
 
 	![image](https://github.com/user-attachments/assets/408413dc-f847-4f15-8cef-7a8b7c230b06)
 
-- ##### **Min Upgrades on included traits**  
+- ##### **[Min Upgrades on included traits]?(#min-upgrades-on-included-traits)**  
   This one is pretty similar to the "min upgrades" but it focuses on traits that have been specified in the "Include / Exclude" tab
   
-- ##### **Min/Max active traits**  
+- ##### **[Min/Max active traits](min-max-active-traits)**  
    For a trait to be considered active it must meet or exceed its minimum breakpoint and is not a unique trait with no further progression possible
    
    For example, the following comp is considered to have 0 active traits
    
    ![image](https://github.com/user-attachments/assets/7de73433-b07f-4d1f-b192-cdec131773ba)
 
-- ##### **Max inactive traits**  
+- ##### **[Max inactive traits](max-inactive-traits)**  
    This calculates the total inactive traits, which is the opposite of an active one.
 
    The above screenshot contains 3 inactive traits
 
-- ##### **Max comp cost**  
+- ##### **[Max comp cost](max-comp-cost)**  
    The original goal of this feature was to compute (using statistical probability) the overall cost, but never really finished coding this feature.
 
    Though it does work, it's not necessary. Once I finish the rest of the functions, I'll work on the cost estimate another day
 
-- ##### **Min/Max Ranged/Tank**  
+- ##### **[Min/Max Ranged/Tank](#min-max-ranged-tank)**  
    For a unit to be considered as ``Ranged`` it must have an attack range of at least >= 4
 
    For a unit to be considered as ``Tank`` it must have an attack range of max <= 1
    
    This ensures that you will get a minimum amount of tanks as well as ranged units.
 
-- ##### **Max champs with 3 traits**  
+- ##### **[Max champs with 3 traits](max-champs-with-3-traits)**  
    I developed this setting for the set 10, because since the program outputs the "best" comp in terms of synergy, units with more than 2 traits tend to have better scorings, while it is true that you might get a good comp, units with 2 or more traits will inherently create a bias towards those traits.
 
    tl;dr more traits = higher probability of being chosen
 
-- ##### **Disallow unbalanced traits**  
+- ##### **[Disallow unbalanced traits](#disallow-unbalanced-traits)**  
    This option will not allow a trait to have a different amount of champions compared to its breakpoints.
 
    TL;DR: If Trait == Anima Squad (3/5/7) but Trait has a value of 6 (so it's active)
   the comp is considered unbalanced, therefore filtered out.
 
-- ##### **Allow excluded traits to have the minimum BP**  
+- ##### **[Allow excluded traits to have the minimum BP](#Allow-excluded-traits-to-have-the-minimum-BP)**  
    If you specified a bunch of traits to be excluded, but do not see any result, or you are willing to give the program some margin of freedom, you can enable this option and instead of seeing those excluded traits as prohibited, it will allow those traits to be active only if they reach their first BP (bronze trait)
 
 - ##### **Traits must all be bronze**  
