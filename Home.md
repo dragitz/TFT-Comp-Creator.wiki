@@ -21,19 +21,19 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
 
 	The **Min Upgrades** feature calculates the total upgrade levels across all active traits in the composition. This helps users understand how well their traits have progressed toward stronger synergies.
 
-	#### **How It Works**
-	1. **Trait Progression Analysis**  
+	##### **How It Works**
+	1. #### **Trait Progression Analysis**  
 	   Each trait in the composition is evaluated against its predefined breakpoints, which represent specific thresholds for increasing the trait's power.
 
-	2. **Upgrade Calculation**  
+	2. #### **Upgrade Calculation**  
 	   - For each active trait:
 		 - The program checks which breakpoint the trait has currently reached.
 		 - If the trait has progressed beyond its initial breakpoint, the program adds the progression level (upgrade count) to the total.
 
-	3. **Result**  
+	3. #### **Result**  
 	   The sum of all upgrade levels across all active traits is returned as the total upgrades for the composition.
 	
-	### **Visual Example**
+	#### **Visual Example**
 	
 	All comps in the screenshot have an upgrade level of 2
 
