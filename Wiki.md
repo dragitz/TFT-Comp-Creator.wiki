@@ -17,7 +17,7 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
 
   Not a level, meaning a comp size of 6 champions can include level 5 units.
 
-- ##### **Depth lvl.**  
+- ##### **[Comp size]Depth lvl.(#depth-lvl)**  
   The program uses the depth level to identify the most frequent traits. 
   For example:
    - A `Depth Level` of 3 will prioritize the top 3 most frequent traits in the composition.
