@@ -76,3 +76,11 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
 
    TL;DR: If Trait == Anima Squad (3/5/7) but Trait has a value of 6 (so it's active)
   the comp is considered unbalanced, therefore filtered out.
+
+- ##### **Allow excluded traits to have the minimum BP**  
+   If you specified a bunch of traits to be excluded, but do not see any result, or you are willing to give the program some margin of freedom, you can enable this option and instead of seeing those excluded traits as prohibited, it will allow those traits to be active only if they reach their first BP (bronze trait)
+
+- ##### **Traits must all be bronze**  
+   In TFT there's an augment called ``Bronze For Life`` with different tiers. If you want to generate a comp for that augment, I highly recommend checking this box and also increase the minimum amount of traits.
+
+   Note: Usually, without specifying any additional emblems, you can have at most a number of active traits +1 higher than your total units
