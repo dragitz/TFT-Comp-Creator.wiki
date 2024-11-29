@@ -84,3 +84,17 @@ TFT Comp Creator is a program that was created by Dragitz. It allows the user to
    In TFT there's an augment called ``Bronze For Life`` with different tiers. If you want to generate a comp for that augment, I highly recommend checking this box and also increase the minimum amount of traits.
 
    Note: Usually, without specifying any additional emblems, you can have at most a number of active traits +1 higher than your total units
+
+- ##### **Carry logic**  
+   This is an experimental feature but quite intriguing. When you add a champion into the inclusion tab, and tick this option, you tell the program that the champion(s) are carries. 
+
+   A carry is defined by having all of its traits active. 
+
+   So if you include a champion with 3 traits, the program will only generate comps that have all of the champion traits active
+
+- ##### **Optimizer**  
+   This feature is one of the most used to truly get the most out of this program.
+
+   For each trait that you haven't excluded, it will try to create a comp for that trait.
+
+   Including a trait will create a "combo comp"
